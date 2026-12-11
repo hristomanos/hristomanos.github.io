@@ -1,10 +1,10 @@
 **Role**: Junior Software Developer
 
-**Engine**: Unity
+**Game Engine**: Unity
 
-**Studio**: Yakuto/Miniclip
+**Studio**: [Yakuto](https://yaku.to/)/[Miniclip](https://www.miniclip.com/)
 
-**Team Size**: 12
+**Team Size**: 14
 
 **Duration**: 1 year & 6 months
 
