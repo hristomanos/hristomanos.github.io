@@ -118,7 +118,7 @@ export const projects = [
       "A top-down 2D pirate game where the goal is to pillage enemy islands.",
     longDescription:
       "In this microgame project the player controls a pirate ship, which can move in all directions and shoot cannonballs at enemy ships. The player must navigate through the ocean, avoiding obstacles and enemy fire, while trying to destroy as many enemy ships as possible. The game features a simple scoring system, where the player earns points for each enemy ship destroyed. The game ends when the player's ship is destroyed or when the player successfully captures all enemy islands." ,
-    tech: ["C#", "Unity", "2D", "Tileset", "Character controller", "Game mechanics"],
+    tech: ["C#", "Unity", "2D Game development", "Unity Tilemap", "Cinemachine", "2D Physics", "Gameplay programming", "Enemy AI", "Combat Systems", "Rapid Prototyping", "Level Design"],
     image: "/images/Pirate/PirateGameCover1.png",
     links: {
       live: null,
